@@ -1,6 +1,12 @@
 # Casino Test - Best Online Casinos for Online Pokies Australia 2025
 
-A comprehensive HTML guide to the best Australian online casinos with PayID withdrawals, bonuses, game libraries, and expert reviews.
+A semantically structured and SEO-friendly HTML page converted from a Google Doc, featuring comprehensive guides to the best Australian online casinos with PayID withdrawals, bonuses, game libraries, and expert reviews.
+
+## Project Overview
+
+This project converts the content from [Google Doc](https://docs.google.com/document/d/1DLbSnAGZa8CBYCjk0G4vQjzqmXP7DGLjpLfCmyiVkwU/edit?tab=t.0) into a semantically structured and SEO-friendly HTML page.
+
+The overall structure and styling approach follows the example from [Today Tonight Adelaide](https://www.todaytonightadelaide.com.au/).
 
 ## Project Structure
 
